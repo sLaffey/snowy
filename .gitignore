@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Fabric / Minecraft run directories
+run/
+runs/
+
+# Logs
+*.log
+logs/
+
+# Local environment
+.env
+.env.*

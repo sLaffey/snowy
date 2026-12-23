@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "dev.laffey.snowy.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"WeatherEffectRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "snowy",
+	"version": "${version}",
+	"name": "Snowy",
+	"description": "Continuous snowfall in every dimension and biome, with full snow layers turning into powder snow.",
+	"authors": [
+		"sLaffey"
+	],
+	"contact": {
+		"homepage": "https://github.com/sLaffey/snowy",
+		"sources": "https://github.com/sLaffey/snowy"
+	},
+	"icon": "assets/snowy/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.laffey.snowy.Snowy"
+		],
+		"client": [
+			"dev.laffey.snowy.client.SnowyClient"
+		]
+	},
+	"mixins": [
+		"snowy.mixins.json",
+		{
+			"config": "snowy.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

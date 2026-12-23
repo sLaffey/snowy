@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "dev.laffey.snowy.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BiomeMixin",
+		"LevelMixin",
+		"ServerLevelMixin",
+		"SnowLayerBlockMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
